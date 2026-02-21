@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hola, soy Julián, A.K.A Julius 👋
 
-<!--
-**SrJulius/SrJulius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Estudiante de Ingeniería en Computación del Instituto Tecnológico de Costa Rica**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 🚀 Sobre mí
+Actualmente cursando el penúltimo semestre de Ingeniería en Computación en el Tecnológico de Costa Rica. Me apasiona resolver problemas mediante código limpio y eficiente. Creo firmemente que el trabajo en equipo y la colaboración nos lleva a superar cualquier dificultad. Me gusta aprender cosas nuevas y mejorar constantemente.
+
+---
+
+### 🛠️ Habilidades Técnicas
+
+### 🛠️ Habilidades Técnicas
+
+| Lenguajes | Frameworks & Librerías | Herramientas |
+| :--- | :--- | :--- |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=postgresql&logoColor=white) | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+
+<!-- 
+### 📂 Proyectos Destacados
+
+| Proyecto | Descripción | Tecnologías |
+| :--- | :--- | :--- |
+| **[Nombre](link-al-repo)** | Breve descripción.
+| **[Nombre](link-al-repo)** | Breve descripción.
+| **[Nombre](link-al-repo)** | Breve descripción.
+
 -->
+---
+
+### 📫 Contactos
+
+- 🔗 **LinkedIn:** [linkedin.com/in/jmadrigal-chinchilla](https://linkedin.com/in/jmadrigal-chinchilla)
+- 📧 **Email:** [julian.madrigal175@gmail.com](mailto:julian.madrigal175@gmail.com)
+
+---
+
+*Gracias por visitar mi perfil.*
+*“We can not solve our problems with the same level of thinking that created them.”
+-- Albert Einstein*
